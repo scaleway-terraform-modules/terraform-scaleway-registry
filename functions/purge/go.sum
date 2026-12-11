@@ -1,5 +1,5 @@
-github.com/scaleway/scaleway-sdk-go v1.41.0 h1:WFJ6lwJCjx8ZAzlrsRPq4k60NnnNK2Y5fRCd5heOczw=
-github.com/scaleway/scaleway-sdk-go v1.41.0/go.mod h1:V7TfEMm3mctsBWYkWVNAW8R6f1KjFUtNgXdoD05onRg=
+github.com/scaleway/scaleway-sdk-go v1.42.0 h1:WkneqjqaHuXB4Pq94zDIKsxtVvivRdm2WZ2JAJ6kTWs=
+github.com/scaleway/scaleway-sdk-go v1.42.0/go.mod h1:V7TfEMm3mctsBWYkWVNAW8R6f1KjFUtNgXdoD05onRg=
 gopkg.in/check.v1 v0.0.0-20161208181325-20d25e280405 h1:yhCVgyC4o1eVCa2tZl7eS0r+SDo693bJlVdllGtEeKM=
 gopkg.in/check.v1 v0.0.0-20161208181325-20d25e280405/go.mod h1:Co6ibVJAznAaIkqp8huTwlJQCZ016jof/cbN4VW5Yz0=
 gopkg.in/yaml.v3 v3.0.1 h1:fxVm/GzAzEWqLHuvctI91KS9hhNmmWOoWu0XTYJS7CA=
